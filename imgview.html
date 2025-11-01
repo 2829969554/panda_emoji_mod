@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+<div id="emoji_view" style="width:1000px;background-color: green;">
+</div>
+
+<script type="text/javascript">	
+	//表情列表
+	var imglist = [
+		"1.chigua","2.dalian","3.ganfan","4.chuoni","5.liekai","6.jinqian",
+		"7.xiaoku","8.baishou","9.tiaomei","10.toukan","11.mobai","12.bixin",
+		"13.wuyu","14.suanninmen","15.moyu","16.caigou","17.zhayan","18.weiqu","19.sese","20.deyi",
+		"21.liulei","22.haixiu","23.bizui","24.keshui","25.daku","26.daimao","27.fahuo","28.lueluelue","29.ciyaxiao","30.jingya",
+		"31.kelian","32.liuhan","33.paoxiao","34.zhoumeixiao","35.zhuani","36.chaoxiao","37.koubi","38.outu","39.qiexi","40.kenai",
+		"41.yihuo","42.baiyan","43.jie","44.kun","45.jinxia","46.lenhan","47.haidao","48.zhuai","49.fendou","50.yiwen",
+		"51.yun","52.shuai","53.guzhang","54.chuxiu","55.zuohen","56.youhen","57.fuck","58.qinwen","59.tanqi","60.zhayankuai",
+		"61.aida","62.kesou","63.zan","64.ding","65.yinxian","66.666","67.tiaoxin","68.penquan","69.xinlie","70.xindon",
+		"71.woshou","72.shi","73.meigui","74.huaxie","75.xianhua","76.dazui"
+
+	];
+
+	//循环渲染
+	for (var i = 0; i < imglist.length; i++) {
+		emoji_addview(imglist[i],i)
+	}
+	/*************函数头********************/
+	//向DIV标签表情列表添加表情
+	function emoji_addview(emoji_name,id){
+		console.log(emoji_name,id);
+		document.getElementById('emoji_view').innerHTML+='<img id="emoji_' + id +'" src="'+emoji_name + '/output.gif'+'" alt="" width="100px" height="auto" ></img>';
+	}
+/********************函数尾********************/
+
+</script>
+</body>
+</html>
